@@ -1,33 +1,36 @@
 {
-  "name": "library-managment",
-  "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "name": "booknest-library-management",
+  "version": "2.0.0",
+  "description": "BookNest - Smart Library Management System (React + Vite Frontend & Modular Express JSON Backend)",
   "directories": {
     "doc": "docs"
   },
   "scripts": {
-    "start": "node server.js",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "install:all": "npm --prefix frontend install && npm --prefix backend install",
+    "dev": "npm --prefix frontend run dev",
+    "dev:backend": "npm --prefix backend run start",
+    "build": "npm --prefix frontend run build",
+    "preview": "npm --prefix frontend run preview",
+    "start": "npm --prefix backend run start",
+    "start:prod": "npm --prefix backend run start:prod",
+    "test": "npm --prefix frontend test",
+    "test:unit": "npm --prefix frontend test",
+    "test:api": "node tests/api/test_all.js && node tests/api/test_reviews.js && node tests/api/test_notifications.js && node tests/api/test_chatbot.js && node tests/api/test_general_ai.js",
+    "test:e2e": "node tests/e2e/audit_browser_ui.js && node tests/e2e/audit_chatbot_ui.js && node tests/e2e/react_e2e.js && node tests/e2e/test_reviews_e2e.js && node tests/e2e/test_notifications_e2e.js"
   },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/Saksham-Aggarwal-108/LIBRARY-MANAGMENT.git"
   },
-  "keywords": [],
-  "author": "",
+  "keywords": [
+    "react",
+    "vite",
+    "express",
+    "library-management",
+    "booknest"
+  ],
   "license": "ISC",
   "type": "commonjs",
-  "bugs": {
-    "url": "https://github.com/Saksham-Aggarwal-108/LIBRARY-MANAGMENT/issues"
-  },
-  "homepage": "https://github.com/Saksham-Aggarwal-108/LIBRARY-MANAGMENT#readme",
-  "dependencies": {
-    "@google/genai": "^2.31.0",
-    "cors": "^2.8.6",
-    "dotenv": "^18.0.9",
-    "express": "^5.3.0"
-  },
   "devDependencies": {
     "playwright": "^1.64.1"
   }

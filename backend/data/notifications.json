@@ -1,0 +1,36 @@
+[
+  {
+    "id": "ntf_1797054322557_01dq6",
+    "userId": "usr_student_01",
+    "title": "Overdue Book Alert",
+    "message": "\"Ikigai\" was due on 2026-07-16 and is 149 days overdue.",
+    "type": "OVERDUE_ALERT",
+    "bookId": 3,
+    "relatedId": "brw_3",
+    "coverImage": null,
+    "actionUrl": "/dashboard/issued",
+    "createdAt": "2026-12-12T05:45:22.557Z",
+    "updatedAt": "2026-12-12T05:45:22.557Z",
+    "isRead": false,
+    "resolved": false,
+    "isDeleted": false,
+    "dedupKey": "overdue:brw_3"
+  },
+  {
+    "id": "ntf_1797054322557_5sy3x",
+    "userId": "usr_student_01",
+    "title": "Overdue Book Alert",
+    "message": "\"Merchant of Venice\" was due on 2026-07-29 and is 136 days overdue.",
+    "type": "OVERDUE_ALERT",
+    "bookId": 2,
+    "relatedId": "brw_1",
+    "coverImage": null,
+    "actionUrl": "/dashboard/issued",
+    "createdAt": "2026-12-12T05:45:22.557Z",
+    "updatedAt": "2026-12-12T05:45:22.557Z",
+    "isRead": false,
+    "resolved": false,
+    "isDeleted": false,
+    "dedupKey": "overdue:brw_1"
+  }
+]

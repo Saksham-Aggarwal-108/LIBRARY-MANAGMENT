@@ -1,0 +1,274 @@
+/* Dashboard Layout, Sidebar, Stats, Tables & Panels */
+
+.dashboard-layout {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: var(--spacing-xxl);
+  align-items: start;
+}
+
+.dashboard-sidebar {
+  background-color: var(--bg-white);
+  padding: var(--spacing-xl) var(--spacing-lg);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-md);
+  text-align: center;
+}
+
+.dashboard-profile-widget {
+  margin-bottom: var(--spacing-xl);
+  padding-bottom: var(--spacing-lg);
+  border-bottom: 1px solid var(--border-color);
+}
+
+.dashboard-avatar {
+  width: 70px;
+  height: 70px;
+  background-color: var(--accent-light);
+  color: var(--accent-color);
+  font-family: var(--font-headings);
+  font-size: 1.6rem;
+  font-weight: 700;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto var(--spacing-md) auto;
+  box-shadow: var(--shadow-sm);
+}
+
+.dashboard-profile-widget h3 {
+  font-size: 1.2rem;
+  margin-bottom: 2px;
+}
+
+.dashboard-menu {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+  text-align: left;
+}
+
+.dashboard-tab-btn, .dashboard-tab-btn-logout {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0.75rem var(--spacing-md);
+  border-radius: var(--radius-sm);
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--primary-light);
+  transition: all var(--transition-fast);
+}
+
+.dashboard-tab-btn:hover {
+  background-color: var(--bg-secondary);
+  color: var(--accent-color);
+}
+
+.dashboard-tab-btn.active {
+  background-color: var(--accent-light);
+  color: var(--accent-hover);
+  font-weight: 600;
+}
+
+.dashboard-tab-btn-logout {
+  color: #ef4444;
+}
+
+.dashboard-tab-btn-logout:hover {
+  background-color: #fee2e2;
+}
+
+.dashboard-panel {
+  display: none;
+}
+
+.dashboard-panel.active {
+  display: block;
+  animation: fadeIn var(--transition-fast) forwards;
+}
+
+.dashboard-panel h2 {
+  font-size: 1.85rem;
+  color: var(--primary-color);
+}
+
+.dashboard-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--spacing-lg);
+  margin-top: var(--spacing-lg);
+}
+
+.dashboard-stat-card {
+  background-color: var(--bg-white);
+  padding: var(--spacing-lg);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+}
+
+.stat-icon {
+  width: 50px;
+  height: 50px;
+  background-color: var(--accent-light);
+  color: var(--accent-hover);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.4rem;
+  flex-shrink: 0;
+}
+
+.dashboard-stat-card h4 {
+  font-size: 1.6rem;
+  line-height: 1.1;
+  color: var(--primary-color);
+}
+
+.dashboard-stat-card p {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.issued-books-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: var(--spacing-sm);
+}
+
+.issued-books-table th, .issued-books-table td {
+  padding: 0.95rem var(--spacing-md);
+  text-align: left;
+  border-bottom: 1px solid var(--border-color);
+  font-size: 0.9rem;
+}
+
+.issued-books-table th {
+  background-color: var(--bg-secondary);
+  color: var(--primary-color);
+  font-weight: 600;
+}
+
+.issued-books-table td {
+  color: var(--text-dark);
+}
+
+.issued-books-table tbody tr:hover {
+  background-color: var(--bg-secondary);
+}
+
+
+html.dark-mode .dashboard-sidebar {
+  background-color: var(--bg-secondary);
+  border-right: 1px solid var(--border-color);
+}
+
+html.dark-mode .dashboard-tab-btn:hover,
+html.dark-mode .dashboard-tab-btn.active {
+  background-color: var(--bg-primary);
+}
+
+
+/* Light Mode Dashboard Surfaces */
+
+/* Dashboard */
+html:not(.dark-mode) .dashboard-sidebar {
+  background-color: #ffffff;
+  border: 1px solid #dfe8f1;
+  box-shadow: 0 10px 26px rgba(16, 42, 67, 0.06);
+}
+
+html:not(.dark-mode) .dashboard-tab-btn:hover {
+  background-color: #eaf2f8;
+  color: #102a43;
+}
+
+html:not(.dark-mode) .dashboard-tab-btn.active {
+  background-color: #dceaf7;
+  color: #102a43;
+  border-left: 3px solid #f59e0b;
+}
+
+html:not(.dark-mode) .issued-books-table th {
+  background-color: #eaf2f8;
+  color: #102a43;
+}
+
+html:not(.dark-mode) .issued-books-table tbody tr:hover {
+  background-color: #f5f8fc;
+}
+
+/* Dashboard Recently Viewed Books */
+.dashboard-recent-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  gap: var(--spacing-md);
+}
+
+.dashboard-recent-item {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  padding: var(--spacing-sm);
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-color);
+  background-color: var(--bg-primary);
+  text-decoration: none;
+  color: var(--text-dark);
+  transition: transform var(--transition-fast), border-color var(--transition-fast);
+}
+
+.dashboard-recent-item:hover {
+  transform: translateY(-2px);
+  border-color: var(--accent-color);
+}
+
+.dashboard-recent-item img {
+  width: 48px;
+  height: 64px;
+  object-fit: cover;
+  border-radius: 4px;
+  flex-shrink: 0;
+}
+
+.dashboard-recent-meta {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.dashboard-recent-meta strong {
+  font-size: 0.9rem;
+  color: var(--primary-color);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.dashboard-recent-meta span {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+html.dark-mode .dashboard-recent-card {
+  background-color: var(--bg-secondary) !important;
+  border: 1px solid var(--border-color);
+}
+
+html.dark-mode .dashboard-recent-item {
+  background-color: var(--bg-primary);
+  border-color: var(--border-color);
+  color: #f8fafc;
+}
+
+html.dark-mode .dashboard-recent-meta strong {
+  color: #f8fafc;
+}
