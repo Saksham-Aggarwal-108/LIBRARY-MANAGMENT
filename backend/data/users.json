@@ -1,0 +1,22 @@
+[
+  {
+    "id": "usr_student_01",
+    "name": "Jane Student",
+    "username": "student",
+    "email": "student@library.com",
+    "role": "student",
+    "passwordHash": "ff66c3409532cfc6fa42e8fdd21cc72d:f83d2c62749042903525d15916a8ea19fbb51af16f0f26043584e94ec7fcf2dc4ae39655c1d6d3f4a6db3bf04c59692e585610412502ca739f0e10ccbe717317",
+    "cardId": "BN-98234-2026",
+    "createdAt": "2026-12-12T05:45:22.517Z"
+  },
+  {
+    "id": "usr_librarian_01",
+    "name": "Librarian Admin",
+    "username": "librarian",
+    "email": "admin@library.com",
+    "role": "admin",
+    "passwordHash": "a59ad7c64563eb0190ee2139e3be22e9:c8902465956167f54781f4bb2523d9415dee507fb9c4a8046a991b18665bc6104a5bcd96a000ae916649772eae1da09e76b76a7d91706f3d3d4c873377c38599",
+    "cardId": "BN-10001-2026",
+    "createdAt": "2026-12-12T05:45:22.555Z"
+  }
+]

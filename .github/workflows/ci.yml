@@ -1,0 +1,35 @@
+name: BookNest CI
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+    branches: [main, master]
+
+jobs:
+  frontend-and-backend-check:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Install backend dependencies
+        run: npm --prefix backend ci
+
+      - name: Install frontend dependencies
+        run: npm --prefix frontend ci
+
+      - name: Run Frontend Jest + React Testing Library Suites
+        run: npm --prefix frontend test
+
+      - name: Build Frontend Production Bundle
+        run: npm --prefix frontend run build
+
+      - name: Verify Backend Entry Syntax
+        run: node --check backend/server.js
