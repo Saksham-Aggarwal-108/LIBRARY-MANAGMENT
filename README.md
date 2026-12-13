@@ -16,6 +16,11 @@
 
 ---
 
+🚀 Live Demo: https://booknest1-bay.vercel.app
+
+BookNest is a smart and user-friendly library management platform built with React.js, Node.js, Express.js, HTML, CSS and JavaScript.
+
+
 ## Key Features
 
 - **Home & Discovery (`/`, `/about`, `/gallery`)**: Split hero with quick book search, animated library stats carousel counters, featured books, announcements, newsletter subscription, and interactive campus gallery lightbox.
